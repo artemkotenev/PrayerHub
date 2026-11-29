@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #f7f9fa;
+    --foreground: #171717;
+    --primary: #C41E3A;
+    --primary-content: #421104;
+    --secondary: #01df72;
+    --secondary-content: #022d14;
+    --accent: #d3a45f;
+    --accent-content: #411e03;
+    --neutral: #43546a;
+    --error: #ff637d;
+    --success: #00d390;
+
+    --font-headline: 'Inter', sans-serif;
+    --font-size-headline: 45px;
+    --font-weight-headline: 600;
+
+    --font-headline2: 'Inter', sans-serif;
+    --font-size-headline2: 30px;
+    --font-weight-headline2: 400;
+
+    --font-headline3: 'Inter', sans-serif;
+    --font-size-headline3: 20px;
+    --font-weight-headline3: 400;
+
+    --font-headline4: 'Inter', sans-serif;
+    --font-size-headline4: 15px;
+    --font-weight-headline4: 400;
+
+    --font-headline5: 'Inter', sans-serif;
+    --font-size-headline5: 10px;
+    --font-weight-headline5: 400;
+
+    --font-lead: 'Inter', sans-serif;
+    --font-size-lead: 11px;
+    --font-weight-lead: 300;
+
+    --font-paragraph: 'Inter', sans-serif;
+    --font-size-paragraph: 10px;
+    --font-weight-paragraph: 200;
+
+    --font-button: 'Inter', sans-serif;
+    --font-size-button: 11px;
+    --font-weight-button: 700;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
